@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>FREE DRAGON</title>
+  <meta property="og:title" content="FREE DRAGON">
+  <meta property="og:site_name" content="FREE DRAGON">
+  <meta property="og:image" content="https://static.wikia.nocookie.net/ukradite-breinrot/images/d/dd/DragonCanneloni.webp/revision/latest?cb=20250902171304&path-prefix=ru">
+  <meta property="og:description" content="Get your FREE DRAGON now!">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scare-overlay" id="scareOverlay">
+    <video id="scare-video" autoplay muted></video>
+  </div>
+  
+  <div class="scare-message" id="scareMessage">ERROR!</div>
+
+  <div class="container" id="mainContainer">
+    <div class="dragon-image-container">
+      <img 
+        src="https://static.wikia.nocookie.net/ukradite-breinrot/images/d/dd/DragonCanneloni.webp/revision/latest?cb=20250902171304&path-prefix=ru" 
+        alt="Dragon Cannelloni" 
+        class="dragon-image"
+        id="dragonImage"
+      >
+    </div>
+    
+    <h1 class="title">FREE DRAGON</h1>
+    <p class="subtitle">Click below to get Dragon Cannelloni</p>
+    
+    <button class="get-btn" id="getBtn">GET DRAGON</button>
+  </div>
+
+  <audio id="scare-sound" preload="auto">
+    <source src="https://assets.mixkit.co/sfx/preview/mixkit-horror-scream-2836.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
